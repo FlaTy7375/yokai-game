@@ -1,0 +1,73 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="kappaBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#66BB6A;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#4CAF50;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#388E3C;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="kappaBowl">
+      <stop offset="0%" style="stop-color:#A0522D;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B4513;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="water">
+      <stop offset="0%" style="stop-color:#4FC3F7;stop-opacity:0.9" />
+      <stop offset="100%" style="stop-color:#29B6F6;stop-opacity:0.7" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Тело -->
+  <ellipse cx="32" cy="32" rx="12" ry="16" fill="url(#kappaBody)"/>
+  <ellipse cx="32" cy="32" rx="10" ry="14" fill="#4CAF50" opacity="0.9"/>
+  
+  <!-- Панцирь на спине -->
+  <ellipse cx="32" cy="28" rx="11" ry="13" fill="#2E7D32" opacity="0.6"/>
+  <path d="M24 24 Q32 20 40 24" stroke="#1B5E20" stroke-width="1.5" fill="none" opacity="0.7"/>
+  <path d="M24 28 Q32 24 40 28" stroke="#1B5E20" stroke-width="1.5" fill="none" opacity="0.7"/>
+  
+  <!-- Голова -->
+  <circle cx="32" cy="18" r="11" fill="url(#kappaBody)"/>
+  <circle cx="32" cy="18" r="9" fill="#4CAF50"/>
+  
+  <!-- Чаша на голове - важная деталь -->
+  <ellipse cx="32" cy="10" rx="9" ry="4" fill="url(#kappaBowl)"/>
+  <ellipse cx="32" cy="10" rx="8" ry="3.5" fill="#A0522D"/>
+  <ellipse cx="32" cy="9.5" rx="7" ry="3" fill="#CD853F"/>
+  <!-- Вода в чаше -->
+  <ellipse cx="32" cy="10" rx="6" ry="2" fill="url(#water)"/>
+  <ellipse cx="32" cy="9.5" rx="5" ry="1.5" fill="#81D4FA" opacity="0.8"/>
+  <!-- Блики на воде -->
+  <ellipse cx="30" cy="9" rx="2" ry="1" fill="#FFF" opacity="0.6"/>
+  
+  <!-- Глаза -->
+  <circle cx="28" cy="16" r="3" fill="#000"/>
+  <circle cx="36" cy="16" r="3" fill="#000"/>
+  <circle cx="28" cy="16" r="1.5" fill="#FFF"/>
+  <circle cx="36" cy="16" r="1.5" fill="#FFF"/>
+  <circle cx="28.5" cy="15.5" r="0.5" fill="#000"/>
+  <circle cx="36.5" cy="15.5" r="0.5" fill="#000"/>
+  
+  <!-- Рот - клювоподобный -->
+  <ellipse cx="32" cy="22" rx="4.5" ry="2.5" fill="#2E7D32"/>
+  <ellipse cx="32" cy="22" rx="3.5" ry="2" fill="#388E3C"/>
+  
+  <!-- Руки -->
+  <ellipse cx="20" cy="30" rx="6" ry="9" fill="url(#kappaBody)"/>
+  <ellipse cx="44" cy="30" rx="6" ry="9" fill="url(#kappaBody)"/>
+  
+  <!-- Перепонки между пальцами -->
+  <path d="M16 32 L14 34 L16 36" stroke="#2E7D32" stroke-width="2" fill="none"/>
+  <path d="M18 34 L16 36 L18 38" stroke="#2E7D32" stroke-width="1.5" fill="none"/>
+  <path d="M48 32 L50 34 L48 36" stroke="#2E7D32" stroke-width="2" fill="none"/>
+  <path d="M46 34 L48 36 L46 38" stroke="#2E7D32" stroke-width="1.5" fill="none"/>
+  
+  <!-- Ноги -->
+  <ellipse cx="26" cy="50" rx="5" ry="7" fill="url(#kappaBody)"/>
+  <ellipse cx="38" cy="50" rx="5" ry="7" fill="url(#kappaBody)"/>
+  
+  <!-- Лапы с перепонками -->
+  <path d="M22 52 L20 54 L22 56" stroke="#2E7D32" stroke-width="1.5" fill="none"/>
+  <path d="M42 52 L44 54 L42 56" stroke="#2E7D32" stroke-width="1.5" fill="none"/>
+  
+  <!-- Тень -->
+  <ellipse cx="32" cy="58" rx="12" ry="3" fill="#000" opacity="0.3"/>
+</svg>

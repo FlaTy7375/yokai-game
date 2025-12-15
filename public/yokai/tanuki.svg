@@ -1,0 +1,81 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tanukiBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#A0522D;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#8B4513;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#654321;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="tanukiEye">
+      <stop offset="0%" style="stop-color:#FFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#DDD;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Тело -->
+  <ellipse cx="32" cy="32" rx="12" ry="16" fill="url(#tanukiBody)"/>
+  <ellipse cx="32" cy="32" rx="10" ry="14" fill="#8B4513" opacity="0.9"/>
+  
+  <!-- Полоски на теле -->
+  <path d="M24 28 Q32 26 40 28" stroke="#654321" stroke-width="1.5" fill="none" opacity="0.6"/>
+  <path d="M24 32 Q32 30 40 32" stroke="#654321" stroke-width="1.5" fill="none" opacity="0.6"/>
+  
+  <!-- Голова -->
+  <circle cx="32" cy="18" r="11" fill="#654321"/>
+  <circle cx="32" cy="18" r="9" fill="url(#tanukiBody)"/>
+  
+  <!-- Характерная маска енота - черная вокруг глаз -->
+  <path d="M24 12 Q28 8 32 12 Q36 8 40 12 Q38 18 36 16 Q32 20 28 16 Q26 18 24 12" fill="#000"/>
+  <path d="M26 14 Q30 10 32 14 Q34 10 38 14 Q36 18 34 17 Q32 19 30 17 Q28 18 26 14" fill="#654321"/>
+  
+  <!-- Уши -->
+  <path d="M24 10 L26 6 L28 10" fill="#654321"/>
+  <path d="M36 10 L38 6 L40 10" fill="#654321"/>
+  <path d="M24 10 L26 8 L28 10" fill="#8B4513"/>
+  <path d="M36 10 L38 8 L40 10" fill="#8B4513"/>
+  <path d="M25 9 L26 7 L27 9" fill="#A0522D" opacity="0.8"/>
+  <path d="M37 9 L38 7 L39 9" fill="#A0522D" opacity="0.8"/>
+  
+  <!-- Глаза -->
+  <circle cx="28" cy="16" r="2.5" fill="#000"/>
+  <circle cx="36" cy="16" r="2.5" fill="#000"/>
+  <circle cx="28" cy="16" r="1.5" fill="url(#tanukiEye)"/>
+  <circle cx="36" cy="16" r="1.5" fill="url(#tanukiEye)"/>
+  <circle cx="28.3" cy="15.7" r="0.5" fill="#000"/>
+  <circle cx="36.3" cy="15.7" r="0.5" fill="#000"/>
+  
+  <!-- Нос -->
+  <ellipse cx="32" cy="20" rx="2.5" ry="2" fill="#000"/>
+  <ellipse cx="32" cy="20" rx="1.5" ry="1" fill="#654321" opacity="0.6"/>
+  
+  <!-- Рот -->
+  <path d="M30 22 L32 24 L34 22" stroke="#000" stroke-width="1.5" fill="none"/>
+  
+  <!-- Хвост - пушистый с полосками -->
+  <path d="M20 40 Q14 28 10 34 Q14 40 20 46 Q22 43 20 40" fill="#654321"/>
+  <path d="M20 42 Q18 38 20 40" stroke="#8B4513" stroke-width="2" fill="none"/>
+  <path d="M20 44 Q18 40 20 42" stroke="#A0522D" stroke-width="2" fill="none"/>
+  <path d="M20 46 Q18 42 20 44" stroke="#8B4513" stroke-width="2" fill="none"/>
+  
+  <!-- Детали хвоста -->
+  <path d="M12 36 L14 34 L12 32" stroke="#654321" stroke-width="1.5" fill="none"/>
+  <path d="M16 38 L18 36 L16 34" stroke="#654321" stroke-width="1.5" fill="none"/>
+  
+  <!-- Ноги -->
+  <ellipse cx="26" cy="50" rx="5" ry="7" fill="#654321"/>
+  <ellipse cx="38" cy="50" rx="5" ry="7" fill="#654321"/>
+  
+  <!-- Лапы -->
+  <circle cx="24" cy="54" r="2.5" fill="#000"/>
+  <circle cx="28" cy="54" r="2.5" fill="#000"/>
+  <circle cx="36" cy="54" r="2.5" fill="#000"/>
+  <circle cx="40" cy="54" r="2.5" fill="#000"/>
+  
+  <!-- Подушечки лап -->
+  <ellipse cx="24" cy="54" rx="1.5" ry="1" fill="#654321"/>
+  <ellipse cx="28" cy="54" rx="1.5" ry="1" fill="#654321"/>
+  <ellipse cx="36" cy="54" rx="1.5" ry="1" fill="#654321"/>
+  <ellipse cx="40" cy="54" rx="1.5" ry="1" fill="#654321"/>
+  
+  <!-- Тень -->
+  <ellipse cx="32" cy="58" rx="12" ry="3" fill="#000" opacity="0.3"/>
+</svg>
