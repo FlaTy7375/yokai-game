@@ -1,0 +1,60 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shinjukuKappaBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#B2FF59;stop-opacity:1" />
+      <stop offset="55%" style="stop-color:#76FF03;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#33691E;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="shinjukuKappaGlow">
+      <stop offset="0%" style="stop-color:#CCFF90;stop-opacity:0.9" />
+      <stop offset="50%" style="stop-color:#76FF03;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#33691E;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Свечение -->
+  <circle cx="32" cy="30" r="23" fill="url(#shinjukuKappaGlow)"/>
+
+  <!-- Тело -->
+  <path
+    d="M24 26
+       Q24 21 28 19.5
+       Q32 18.5 36 19.5
+       Q40 21 40 26
+       Q40 32 37.5 36
+       Q35 40 32 40
+       Q29 40 26.5 36
+       Q24 32 24 26Z"
+    fill="url(#shinjukuKappaBody)"/>
+
+  <!-- Голова-чаша -->
+  <circle cx="32" cy="22" r="7" fill="#AEEA00"/>
+  <ellipse cx="32" cy="20.5" rx="5.3" ry="2.3" fill="#E0F7FA"/>
+
+  <!-- Лапы -->
+  <path d="M26 40 Q25 44 26 48 Q28 48 29 46 Q28.5 44 28.5 40Z" fill="#558B2F"/>
+  <path d="M38 40 Q39 44 38 48 Q36 48 35 46 Q35.5 44 35.5 40Z" fill="#558B2F"/>
+
+  <!-- Перепончатые руки -->
+  <path d="M23 30 Q18 30 16 34 Q19 35 22 34Z" fill="#76FF03"/>
+  <path d="M41 30 Q46 30 48 34 Q45 35 42 34Z" fill="#76FF03"/>
+
+  <!-- Лицо -->
+  <circle cx="29" cy="24" r="2.4" fill="#1B5E20"/>
+  <circle cx="35" cy="24" r="2.4" fill="#1B5E20"/>
+  <circle cx="28.5" cy="23.6" r="0.9" fill="#FFFFFF"/>
+  <circle cx="34.5" cy="23.6" r="0.9" fill="#FFFFFF"/>
+
+  <!-- Рот -->
+  <path d="M29 27.8 Q32 29.5 35 27.8" stroke="#2E7D32" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+
+  <!-- Маленький жетон метро (символ подземных рек/коммуникаций) -->
+  <circle cx="32" cy="33.5" r="2.2" fill="#00E5FF"/>
+  <path d="M30.8 33.5 H33.2" stroke="#004D40" stroke-width="1.2" stroke-linecap="round"/>
+</svg>
+
+
+
+
+
+

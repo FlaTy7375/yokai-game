@@ -1,0 +1,56 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Злой ОНИ: тот же силуэт, но более резкие брови и оскал -->
+  <defs>
+    <linearGradient id="oniBodyAngry" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFCDD2;stop-opacity:1" />
+      <stop offset="60%" style="stop-color:#E53935;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#B71C1C;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="oniGlowAngry">
+      <stop offset="0%" style="stop-color:#FF8A80;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#B71C1C;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <circle cx="32" cy="30" r="22" fill="url(#oniGlowAngry)"/>
+
+  <path
+    d="M22 26
+       Q22 20 26 18
+       Q32 16 38 18
+       Q42 20 42 26
+       Q42 32 39 36
+       Q36 40 32 40
+       Q28 40 25 36
+       Q22 32 22 26Z"
+    fill="url(#oniBodyAngry)"/>
+
+  <path d="M26 40 Q25 46 26 50 Q28 50 30 48 Q30 44 30 40Z" fill="#B71C1C"/>
+  <path d="M38 40 Q39 46 38 50 Q36 50 34 48 Q34 44 34 40Z" fill="#B71C1C"/>
+
+  <path d="M26 19 L24 14 Q25 12 27 13 L28 18Z" fill="#FFEB3B"/>
+  <path d="M38 19 L40 14 Q39 12 37 13 L36 18Z" fill="#FFEB3B"/>
+
+  <!-- Глаза уже и злее -->
+  <path d="M25 26 Q28 24 31 26 Q28 27.5 25 26Z" fill="#3E2723"/>
+  <path d="M33 26 Q36 24 39 26 Q36 27.5 33 26Z" fill="#3E2723"/>
+
+  <!-- Агрессивные брови -->
+  <path d="M25 23 Q28 21 31 23" stroke="#4A148C" stroke-width="2" stroke-linecap="round" />
+  <path d="M33 23 Q36 21 39 23" stroke="#4A148C" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Широкий оскал -->
+  <path d="M26 32 Q32 36 38 32" stroke="#3E2723" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M28 32 L29.5 35 L31 32Z" fill="#FFFFFF"/>
+  <path d="M34 32 L35.5 35 L37 32Z" fill="#FFFFFF"/>
+</svg>
+
+
+
+
+
+
+
+
+
+

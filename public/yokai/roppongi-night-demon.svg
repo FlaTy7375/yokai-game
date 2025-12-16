@@ -1,0 +1,67 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="nightDemonBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#CE93D8;stop-opacity:1" />
+      <stop offset="55%" style="stop-color:#7B1FA2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4A148C;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="nightDemonGlow">
+      <stop offset="0%" style="stop-color:#BA68C8;stop-opacity:0.9" />
+      <stop offset="45%" style="stop-color:#8E24AA;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#4A148C;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Свечение -->
+  <circle cx="32" cy="30" r="23" fill="url(#nightDemonGlow)"/>
+
+  <!-- Тело демона -->
+  <path
+    d="M22 26
+       Q22 20 27 18
+       Q32 16 37 18
+       Q42 20 42 26
+       Q42 32 39 36
+       Q36 40 32 40
+       Q28 40 25 36
+       Q22 32 22 26Z"
+    fill="url(#nightDemonBody)"/>
+
+  <!-- Ноги -->
+  <path d="M27 40 Q26 46 27 50 Q29 50 31 48 Q31 44 31 40Z" fill="#4A148C"/>
+  <path d="M37 40 Q38 46 37 50 Q35 50 33 48 Q33 44 33 40Z" fill="#4A148C"/>
+
+  <!-- Рога (неоновые) -->
+  <path d="M26 19 L24 14 Q25 12 27 13 L28 18Z" fill="#E91E63"/>
+  <path d="M38 19 L40 14 Q39 12 37 13 L36 18Z" fill="#E91E63"/>
+  <circle cx="25" cy="15" r="1" fill="#00E5FF"/>
+  <circle cx="39" cy="15" r="1" fill="#00E5FF"/>
+
+  <!-- Бокал с неоновым напитком -->
+  <path d="M40 28 L42 26 L44 28 L44 32 L42 34 L40 32Z" fill="#212121"/>
+  <path d="M42 28 L42 32" stroke="#00E5FF" stroke-width="0.5"/>
+  <rect x="41.5" y="29" width="1" height="2" fill="#E91E63"/>
+
+  <!-- Глаза (неоновые, пьяные) -->
+  <ellipse cx="28" cy="26" rx="4" ry="3.5" fill="#212121"/>
+  <ellipse cx="36" cy="26" rx="4" ry="3.5" fill="#212121"/>
+  <circle cx="27.4" cy="25.6" r="1.4" fill="#00E5FF"/>
+  <circle cx="35.4" cy="25.6" r="1.4" fill="#00E5FF"/>
+
+  <!-- Брови (злые) -->
+  <path d="M24.5 23.5 Q28 21.5 31.5 23.5" stroke="#7B1FA2" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M32.5 23.5 Q36 21.5 39.5 23.5" stroke="#7B1FA2" stroke-width="2" stroke-linecap="round" fill="none"/>
+
+  <!-- Рот с клыками (широкий оскал) -->
+  <path d="M26 32 Q32 35 38 32" stroke="#212121" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M28 32 L29.5 35 L31 32Z" fill="#FFFFFF"/>
+  <path d="M34 32 L35.5 35 L37 32Z" fill="#FFFFFF"/>
+
+  <!-- Руки (с неоновыми браслетами) -->
+  <path d="M23 30 Q20 32 20 36 Q22 34 24 33" fill="#7B1FA2"/>
+  <path d="M41 30 Q44 32 44 36 Q42 34 40 33" fill="#7B1FA2"/>
+  <circle cx="21" cy="33" r="1.2" fill="#00E5FF"/>
+  <circle cx="43" cy="33" r="1.2" fill="#00E5FF"/>
+</svg>
+
+

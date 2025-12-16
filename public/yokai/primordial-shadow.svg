@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Primordial Shadow - Level 6, most rare -->
+  <defs>
+    <linearGradient id="shadowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0F172A;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1E293B;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#334155;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="shadowGlow" cx="50%" cy="50%">
+      <stop offset="0%" style="stop-color:#8B5CF6;stop-opacity:0.9" />
+      <stop offset="50%" style="stop-color:#6366F1;stop-opacity:0.5" />
+      <stop offset="100%" style="stop-color:#1E293B;stop-opacity:0.2" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Glow effect -->
+  <circle cx="50" cy="50" r="48" fill="url(#shadowGlow)" opacity="0.7"/>
+  
+  <!-- Main shadow form - amorphous, shifting -->
+  <ellipse cx="50" cy="48" rx="20" ry="25" fill="url(#shadowGrad)" opacity="0.9"/>
+  <ellipse cx="48" cy="50" rx="18" ry="22" fill="#0F172A"/>
+  
+  <!-- Glowing eyes - multiple -->
+  <circle cx="44" cy="45" r="3" fill="#8B5CF6"/>
+  <circle cx="56" cy="45" r="3" fill="#8B5CF6"/>
+  <circle cx="50" cy="52" r="2.5" fill="#6366F1"/>
+  <circle cx="46" cy="55" r="2" fill="#8B5CF6" opacity="0.7"/>
+  <circle cx="54" cy="55" r="2" fill="#8B5CF6" opacity="0.7"/>
+  
+  <!-- Eye pupils -->
+  <circle cx="44" cy="45" r="1.5" fill="#FBBF24"/>
+  <circle cx="56" cy="45" r="1.5" fill="#FBBF24"/>
+  <circle cx="50" cy="52" r="1" fill="#FBBF24"/>
+  
+  <!-- Shadow tendrils extending -->
+  <path d="M 35 40 Q 28 35 22 30" fill="none" stroke="#6366F1" stroke-width="2" opacity="0.6" stroke-linecap="round"/>
+  <path d="M 65 40 Q 72 35 78 30" fill="none" stroke="#6366F1" stroke-width="2" opacity="0.6" stroke-linecap="round"/>
+  <path d="M 30 55 Q 25 62 20 70" fill="none" stroke="#8B5CF6" stroke-width="2" opacity="0.6" stroke-linecap="round"/>
+  <path d="M 70 55 Q 75 62 80 70" fill="none" stroke="#8B5CF6" stroke-width="2" opacity="0.6" stroke-linecap="round"/>
+  
+  <!-- Mystical symbols within shadow -->
+  <circle cx="50" cy="48" r="12" fill="none" stroke="#8B5CF6" stroke-width="0.8" opacity="0.4"/>
+  <path d="M 50 38 L 54 48 L 50 58 L 46 48 Z" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.5"/>
+  
+  <!-- Energy particles floating -->
+  <circle cx="25" cy="35" r="1.5" fill="#FBBF24" opacity="0.8"/>
+  <circle cx="75" cy="35" r="1.5" fill="#FBBF24" opacity="0.8"/>
+  <circle cx="25" cy="65" r="1.5" fill="#FBBF24" opacity="0.8"/>
+  <circle cx="75" cy="65" r="1.5" fill="#FBBF24" opacity="0.8"/>
+  
+  <!-- Darkness aura waves -->
+  <path d="M 50 20 Q 45 25 40 30 Q 50 35 50 40" fill="none" stroke="#1E293B" stroke-width="1.5" opacity="0.5"/>
+  <path d="M 50 20 Q 55 25 60 30 Q 50 35 50 40" fill="none" stroke="#1E293B" stroke-width="1.5" opacity="0.5"/>
+  <path d="M 50 80 Q 45 75 40 70 Q 50 65 50 60" fill="none" stroke="#1E293B" stroke-width="1.5" opacity="0.5"/>
+  <path d="M 50 80 Q 55 75 60 70 Q 50 65 50 60" fill="none" stroke="#1E293B" stroke-width="1.5" opacity="0.5"/>
+</svg>
+
+
+
+

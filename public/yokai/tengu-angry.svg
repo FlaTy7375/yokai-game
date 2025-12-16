@@ -1,0 +1,72 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Злой ТЭНГУ: ещё более суровый взгляд и клюв-нос -->
+  <defs>
+    <linearGradient id="tenguBodyAngry" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#EDE7F6;stop-opacity:1" />
+      <stop offset="60%" style="stop-color:#7E57C2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#5E35B1;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="tenguGlowAngry">
+      <stop offset="0%" style="stop-color:#B39DDB;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#5E35B1;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <circle cx="32" cy="30" r="22" fill="url(#tenguGlowAngry)"/>
+
+  <path
+    d="M10 30
+       Q14 24 22 24
+       Q20 30 20 34
+       Q16 36 12 34Z"
+    fill="#7E57C2"/>
+  <path
+    d="M54 30
+       Q50 24 42 24
+       Q44 30 44 34
+       Q48 36 52 34Z"
+    fill="#7E57C2"/>
+
+  <path
+    d="M24 26
+       Q26 22 32 22
+       Q38 22 40 26
+       Q42 30 40 36
+       Q38 40 32 42
+       Q26 40 24 36
+       Q22 30 24 26Z"
+    fill="url(#tenguBodyAngry)"/>
+
+  <path d="M30 42 Q30 48 29 52 Q30 52 32 51 Q33 48 33 42Z" fill="#4E342E"/>
+  <path d="M34 42 Q34 48 35 52 Q34 52 32 51 Q31 48 31 42Z" fill="#4E342E"/>
+
+  <!-- Длинный нос-клюв чуть острее -->
+  <path
+    d="M31 26
+       Q30 28 30 30.5
+       Q31 34 32 34
+       Q33 34 34 30.5
+       Q34 28 33 26Z"
+    fill="#E53935"/>
+
+  <!-- Прищуренные глаза -->
+  <path d="M26 26 Q28.5 24.5 31 26 Q28.5 27.5 26 26Z" fill="#1B0B2B"/>
+  <path d="M33 26 Q35.5 24.5 38 26 Q35.5 27.5 33 26Z" fill="#1B0B2B"/>
+
+  <!-- Сильные брови -->
+  <path d="M25 24 Q28 22 31 24" stroke="#311B92" stroke-width="1.8" stroke-linecap="round" />
+  <path d="M33 24 Q36 22 39 24" stroke="#311B92" stroke-width="1.8" stroke-linecap="round" />
+
+  <!-- Рот вниз -->
+  <path d="M28 32 Q32 30 36 32" stroke="#311B58" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+</svg>
+
+
+
+
+
+
+
+
+
+

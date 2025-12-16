@@ -1,0 +1,63 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Злая КИЦУНЭ: прищур, клыки и чуть более тёмный оранжевый -->
+  <defs>
+    <linearGradient id="kitsuneBodyAngry" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFE0B2;stop-opacity:1" />
+      <stop offset="60%" style="stop-color:#FFB74D;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F57C00;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="kitsuneGlowAngry">
+      <stop offset="0%" style="stop-color:#FFCC80;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#F57C00;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <circle cx="32" cy="30" r="22" fill="url(#kitsuneGlowAngry)"/>
+
+  <!-- Хвосты как у обычной кицунэ, но чуть темнее -->
+  <path d="M18 34 Q12 32 10 38 Q14 40 18 40 Z" fill="#FFB74D"/>
+  <path d="M22 36 Q16 34 14 40 Q18 42 22 42 Z" fill="#FFE0B2"/>
+  <path d="M46 34 Q52 32 54 38 Q50 40 46 40 Z" fill="#FFB74D"/>
+  <path d="M42 36 Q48 34 50 40 Q46 42 42 42 Z" fill="#FFE0B2"/>
+
+  <!-- Тело -->
+  <path
+    d="M24 30
+       Q26 26 32 26
+       Q38 26 40 30
+       Q42 34 40 38
+       Q36 40 32 40
+       Q28 40 24 38
+       Q22 34 24 30Z"
+    fill="url(#kitsuneBodyAngry)"/>
+
+  <!-- Голова немного уже и острее -->
+  <path
+    d="M26 24
+       Q28 19 32 19
+       Q36 19 38 24
+       Q38 28 36 30
+       Q32 31.5 28 30
+       Q26 28 26 24Z"
+    fill="url(#kitsuneBodyAngry)"/>
+
+  <!-- Уши -->
+  <path d="M28 22 L26 18 L30 20 Z" fill="#FB8C00"/>
+  <path d="M36 22 L38 18 L34 20 Z" fill="#FB8C00"/>
+
+  <!-- Прищуренные глаза (чуть выше) -->
+  <path d="M27.2 25.5 Q29 24.3 30.8 25.5 Q29 26.6 27.2 25.5Z" fill="#4A2A00"/>
+  <path d="M33.2 25.5 Q35 24.3 36.8 25.5 Q35 26.6 33.2 25.5Z" fill="#4A2A00"/>
+
+  <!-- Мелкие щёчки, но бледнее -->
+  <circle cx="28" cy="28.2" r="1.5" fill="#FFAB91" opacity="0.6"/>
+  <circle cx="36" cy="28.2" r="1.5" fill="#FFAB91" opacity="0.6"/>
+
+  <!-- Нос и более аккуратный злой рот с клыками -->
+  <circle cx="32" cy="29.3" r="1.1" fill="#3E2723"/>
+  <path d="M29.5 31 Q32 29.8 34.5 31" stroke="#5D4037" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+  <path d="M30.3 30.8 L31.1 32.1 L31.9 30.8Z" fill="#FFFFFF"/>
+  <path d="M33.7 30.8 L32.9 32.1 L32.1 30.8Z" fill="#FFFFFF"/>
+</svg>
+
+

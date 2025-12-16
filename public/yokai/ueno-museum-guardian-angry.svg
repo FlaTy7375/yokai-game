@@ -1,0 +1,63 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="museumGuardianBodyAngry" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#9575CD;stop-opacity:1" />
+      <stop offset="55%" style="stop-color:#5E35B1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#311B92;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="museumGuardianGlowAngry">
+      <stop offset="0%" style="stop-color:#7986CB;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#3949AB;stop-opacity:0.7" />
+      <stop offset="100%" style="stop-color:#1A237E;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Свечение -->
+  <circle cx="32" cy="30" r="25" fill="url(#museumGuardianGlowAngry)"/>
+
+  <!-- Крылья -->
+  <path d="M16 28 Q10 30 10 36 Q14 38 18 35 Z" fill="#5E35B1"/>
+  <path d="M48 28 Q54 30 54 36 Q50 38 46 35 Z" fill="#5E35B1"/>
+
+  <!-- Тело -->
+  <path
+    d="M24 26
+       Q24 21 28 19
+       Q32 18 36 19
+       Q40 21 40 26
+       Q40 32 37.5 36
+       Q35 40 32 40
+       Q29 40 26.5 36
+       Q24 32 24 26Z"
+    fill="url(#museumGuardianBodyAngry)"/>
+
+  <!-- Ноги -->
+  <path d="M28 40 Q27 44 28 48 Q30 48 31 46 Q30.5 44 30.5 40Z" fill="#311B92"/>
+  <path d="M36 40 Q37 44 36 48 Q34 48 33 46 Q33.5 44 33.5 40Z" fill="#311B92"/>
+
+  <!-- Длинный нос -->
+  <path d="M32 25 L38 26 Q40 26 40 24 Q38 22.5 35.5 23.2 Z" fill="#E91E63"/>
+
+  <!-- Лицо -->
+  <circle cx="29" cy="24.5" r="2.8" fill="#212121"/>
+  <ellipse cx="26.8" cy="24.2" rx="1.1" ry="0.8" fill="#FF1744"/>
+
+  <!-- Очки-книга (треснувшие) -->
+  <rect x="25" y="23" width="8" height="3" rx="1" fill="#212121" opacity="0.9"/>
+  <rect x="26" y="23.5" width="2.5" height="2" fill="#FF1744" opacity="0.8"/>
+  <rect x="30.5" y="23.5" width="2.5" height="2" fill="#FF1744" opacity="0.8"/>
+  <path d="M29 23.5 L29 26.5" stroke="#212121" stroke-width="1.2" stroke-linecap="round"/>
+
+  <!-- Бровь -->
+  <path d="M26 22 Q28.5 20.5 31 22" stroke="#311B92" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Книга в руке (разорванная) -->
+  <rect x="19" y="30" width="4" height="6" rx="0.5" fill="#212121"/>
+  <rect x="19.5" y="30.5" width="3" height="5" fill="#FFFFFF"/>
+  <path d="M20 31 L22 34" stroke="#FF1744" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
+
+
+
+
+

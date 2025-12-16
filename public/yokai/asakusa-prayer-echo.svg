@@ -1,0 +1,48 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="prayerEchoBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#B2EBF2;stop-opacity:1" />
+      <stop offset="55%" style="stop-color:#00BCD4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0097A7;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="prayerEchoGlow">
+      <stop offset="0%" style="stop-color:#80DEEA;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#00ACC1;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#00838F;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Свечение -->
+  <circle cx="32" cy="30" r="25" fill="url(#prayerEchoGlow)"/>
+
+  <!-- Тело (форма дерева) -->
+  <path
+    d="M32 18
+       Q28 18 26 22
+       Q24 26 24 30
+       Q24 36 26 40
+       Q28 44 32 44
+       Q36 44 38 40
+       Q40 36 40 30
+       Q40 26 38 22
+       Q36 18 32 18Z"
+    fill="url(#prayerEchoBody)"/>
+
+  <!-- Лицо -->
+  <circle cx="29" cy="28" r="2.4" fill="#00838F"/>
+  <circle cx="35" cy="28" r="2.4" fill="#00838F"/>
+  <ellipse cx="28.5" cy="27.6" rx="0.9" ry="0.6" fill="#FFFFFF"/>
+  <ellipse cx="34.5" cy="27.6" rx="0.9" ry="0.6" fill="#FFFFFF"/>
+
+  <!-- Рот (улыбка) -->
+  <path d="M29 33 Q32 35 35 33" stroke="#0097A7" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Листья на голове (бирюзовые) -->
+  <path d="M30 18 L28 15 L32 16 Z" fill="#00BCD4"/>
+  <path d="M34 18 L36 15 L32 16 Z" fill="#00BCD4"/>
+
+  <!-- Волны эха (бирюзовые) -->
+  <path d="M20 30 Q32 25 44 30" stroke="#00BCD4" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.6"/>
+  <path d="M18 30 Q32 23 46 30" stroke="#00BCD4" stroke-width="1" stroke-linecap="round" fill="none" opacity="0.4"/>
+</svg>
+

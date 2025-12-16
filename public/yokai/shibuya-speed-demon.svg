@@ -1,0 +1,63 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="speedDemonBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFE082;stop-opacity:1" />
+      <stop offset="55%" style="stop-color:#FFC107;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF8F00;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="speedDemonGlow">
+      <stop offset="0%" style="stop-color:#FFD54F;stop-opacity:0.9" />
+      <stop offset="50%" style="stop-color:#FFB300;stop-opacity:0.5" />
+      <stop offset="100%" style="stop-color:#FF8F00;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Свечение -->
+  <circle cx="32" cy="30" r="23" fill="url(#speedDemonGlow)"/>
+
+  <!-- Крылья (золотые, с полосами скорости) -->
+  <path d="M16 28 Q10 30 10 36 Q14 38 18 35 Z" fill="#FFD54F"/>
+  <path d="M48 28 Q54 30 54 36 Q50 38 46 35 Z" fill="#FFD54F"/>
+  <path d="M14 30 L18 32" stroke="#FF8F00" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M50 30 L46 32" stroke="#FF8F00" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Тело -->
+  <path
+    d="M24 26
+       Q24 21 28 19
+       Q32 18 36 19
+       Q40 21 40 26
+       Q40 32 37.5 36
+       Q35 40 32 40
+       Q29 40 26.5 36
+       Q24 32 24 26Z"
+    fill="url(#speedDemonBody)"/>
+
+  <!-- Ноги -->
+  <path d="M28 40 Q27 44 28 48 Q30 48 31 46 Q30.5 44 30.5 40Z" fill="#FF8F00"/>
+  <path d="M36 40 Q37 44 36 48 Q34 48 33 46 Q33.5 44 33.5 40Z" fill="#FF8F00"/>
+
+  <!-- Длинный нос (золотой) -->
+  <path d="M32 25 L38 26 Q40 26 40 24 Q38 22.5 35.5 23.2 Z" fill="#FF6F00"/>
+
+  <!-- Лицо -->
+  <circle cx="29" cy="24.5" r="2.6" fill="#212121"/>
+  <circle cx="26.8" cy="24.2" r="1" fill="#FFB300"/>
+
+  <!-- Солнечные очки (золотые) -->
+  <rect x="26" y="23" width="6" height="3" rx="1" fill="#212121" opacity="0.9"/>
+  <rect x="30" y="23" width="6" height="3" rx="1" fill="#212121" opacity="0.9"/>
+  <rect x="26.5" y="23.5" width="2.5" height="2" fill="#FFB300" opacity="0.8"/>
+  <rect x="31" y="23.5" width="2.5" height="2" fill="#FFB300" opacity="0.8"/>
+
+  <!-- Бровь -->
+  <path d="M26 22.5 Q28.5 21.5 31 22.5" stroke="#FF8F00" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Скейтборд (золотой) -->
+  <ellipse cx="20" cy="42" rx="6" ry="2" fill="#FFB300"/>
+  <circle cx="17" cy="42" r="1.2" fill="#212121"/>
+  <circle cx="23" cy="42" r="1.2" fill="#212121"/>
+  <path d="M19 41 L21 43" stroke="#FF8F00" stroke-width="1" stroke-linecap="round"/>
+</svg>
+
+

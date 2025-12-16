@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Eternal Wanderer - Level 6, most rare -->
+  <defs>
+    <linearGradient id="wandererGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1E40AF;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#3B82F6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#60A5FA;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="wandererGlow" cx="50%" cy="50%">
+      <stop offset="0%" style="stop-color:#FCD34D;stop-opacity:0.8" />
+      <stop offset="50%" style="stop-color:#3B82F6;stop-opacity:0.5" />
+      <stop offset="100%" style="stop-color:#1E40AF;stop-opacity:0.2" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Glow effect -->
+  <circle cx="50" cy="50" r="46" fill="url(#wandererGlow)" opacity="0.6"/>
+  
+  <!-- Main body - traveler form with portal elements -->
+  <ellipse cx="50" cy="48" rx="16" ry="20" fill="url(#wandererGrad)"/>
+  
+  <!-- Portal/portal-like feature on chest -->
+  <circle cx="50" cy="48" r="10" fill="#1E3A8A" stroke="#FCD34D" stroke-width="1.5"/>
+  <circle cx="50" cy="48" r="7" fill="none" stroke="#60A5FA" stroke-width="1" opacity="0.7"/>
+  <!-- Portal spiral -->
+  <path d="M 50 48 Q 52 42 54 48 Q 50 54 46 48 Q 50 42 50 48" fill="none" stroke="#FCD34D" stroke-width="1" opacity="0.6"/>
+  
+  <!-- Traveler's cloak/hood -->
+  <path d="M 38 30 Q 35 25 32 20 Q 50 18 68 20 Q 65 25 62 30 Q 50 28 38 30" fill="#1E40AF" opacity="0.8"/>
+  <path d="M 38 30 Q 50 32 62 30 Q 60 38 58 42" fill="#3B82F6" opacity="0.7"/>
+  
+  <!-- Glowing eyes -->
+  <circle cx="44" cy="42" r="2.5" fill="#FCD34D"/>
+  <circle cx="56" cy="42" r="2.5" fill="#FCD34D"/>
+  <circle cx="44" cy="42" r="1" fill="#1E3A8A"/>
+  <circle cx="56" cy="42" r="1" fill="#1E3A8A"/>
+  
+  <!-- Floating runes/symbols -->
+  <text x="30" y="30" font-family="Arial" font-size="10" fill="#FCD34D" opacity="0.7">◈</text>
+  <text x="70" y="30" font-family="Arial" font-size="10" fill="#FCD34D" opacity="0.7">◈</text>
+  <text x="25" y="60" font-family="Arial" font-size="10" fill="#60A5FA" opacity="0.7">◈</text>
+  <text x="75" y="60" font-family="Arial" font-size="10" fill="#60A5FA" opacity="0.7">◈</text>
+  
+  <!-- Energy trails - showing movement -->
+  <path d="M 30 45 Q 25 40 20 35" fill="none" stroke="#60A5FA" stroke-width="2" opacity="0.5" stroke-linecap="round"/>
+  <path d="M 70 45 Q 75 40 80 35" fill="none" stroke="#60A5FA" stroke-width="2" opacity="0.5" stroke-linecap="round"/>
+  <path d="M 30 55 Q 25 60 20 65" fill="none" stroke="#3B82F6" stroke-width="2" opacity="0.5" stroke-linecap="round"/>
+  <path d="M 70 55 Q 75 60 80 65" fill="none" stroke="#3B82F6" stroke-width="2" opacity="0.5" stroke-linecap="round"/>
+  
+  <!-- Staff or walking stick -->
+  <line x1="35" y1="35" x2="32" y2="20" stroke="#FCD34D" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="32" y="18" r="2" fill="#FCD34D"/>
+  
+  <!-- Dimensional rifts around -->
+  <path d="M 50 25 Q 48 22 46 20 Q 50 18 54 20 Q 52 22 50 25" fill="none" stroke="#60A5FA" stroke-width="1" opacity="0.6"/>
+  <path d="M 50 75 Q 48 78 46 80 Q 50 82 54 80 Q 52 78 50 75" fill="none" stroke="#60A5FA" stroke-width="1" opacity="0.6"/>
+</svg>
+
+
+
+

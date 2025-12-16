@@ -3,10 +3,17 @@
 import styled, { keyframes, css } from "styled-components"
 
 const float = keyframes`
-  0%, 100% { transform: translate(-50%, -50%) translateY(0px) rotate(0deg); }
-  25% { transform: translate(-50%, -50%) translateY(-8px) rotate(3deg); }
-  50% { transform: translate(-50%, -50%) translateY(-4px) rotate(-2deg); }
-  75% { transform: translate(-50%, -50%) translateY(-12px) rotate(2deg); }
+  0%, 100% { transform: translate(-50%, -50%) translateY(0px); }
+  25% { transform: translate(-50%, -50%) translateY(-6px); }
+  50% { transform: translate(-50%, -50%) translateY(-3px); }
+  75% { transform: translate(-50%, -50%) translateY(-9px); }
+`
+
+const tenseFloat = keyframes`
+  0%, 100% { transform: translate(-50%, -50%) translate(0px, -2px); }
+  25% { transform: translate(-50%, -50%) translate(2px, -6px); }
+  50% { transform: translate(-50%, -50%) translate(-2px, -4px); }
+  75% { transform: translate(-50%, -50%) translate(1px, -8px); }
 `
 
 const angryShake = keyframes`
@@ -22,36 +29,58 @@ const dissolve = keyframes`
   100% { opacity: 0; transform: scale(2); filter: blur(10px); }
 `
 
-const glow = keyframes`
-  0%, 100% { box-shadow: 0 0 10px rgba(0, 255, 136, 0.5); }
-  50% { box-shadow: 0 0 25px rgba(0, 255, 136, 0.8); }
-`
+/* glow / angryGlow не используются сейчас, оставляем только движение */
 
-const angryGlow = keyframes`
-  0%, 100% { box-shadow: 0 0 15px rgba(255, 51, 102, 0.7); }
-  50% { box-shadow: 0 0 35px rgba(255, 51, 102, 1); }
-`
+export const EntityWrapper = styled.div.attrs((props) => {
+  const style = {
+    left: `${props.$x}%`,
+    top: `${props.$y}%`,
+    transitionDuration: `${2 / props.$speed}s, ${2 / props.$speed}s`,
+  }
 
-export const EntityWrapper = styled.div`
+  if (props.$state === "idle") {
+    const base = props.$threatLevel >= 3 ? 2.4 : 3.2
+    style.animationDuration = `${base / props.$speed}s`
+  } else if (props.$state === "angry") {
+    style.animationDuration = `${0.3 / props.$speed}s`
+  }
+
+  return { style }
+})`
   position: absolute;
-  left: ${(props) => props.$x}%;
-  top: ${(props) => props.$y}%;
   cursor: url('/crosshair.svg') 12 12, pointer;
-  transition: left ${(props) => 2 / props.$speed}s ease-out,
-    top ${(props) => 2 / props.$speed}s ease-out;
   z-index: 10;
+  transition-property: left, top;
+  transition-timing-function: ease-out;
 
   ${(props) =>
     props.$state === "idle" &&
-    css`
-      animation: ${float} ${3 / props.$speed}s ease-in-out infinite;
-    `}
+    (props.$threatLevel >= 3
+      ? css`
+          /* Напряжённое дрожащее парение для опасных, но ещё не злых */
+          animation-name: ${tenseFloat};
+          animation-timing-function: ease-in-out;
+          animation-iteration-count: infinite;
+        `
+      : css`
+          /* Спокойное мягкое парение для безопасных */
+          animation-name: ${float};
+          animation-timing-function: ease-in-out;
+          animation-iteration-count: infinite;
+        `)}
 
   ${(props) =>
     props.$state === "angry" &&
     css`
-      animation: ${angryShake} ${0.3 / props.$speed}s ease-in-out infinite;
+      animation-name: ${angryShake};
+      animation-timing-function: ease-in-out;
+      animation-iteration-count: infinite;
     `}
+
+  /* Лёгкая реакция на hover — без ломания прицела и трансформаций анимации */
+  &:hover ${'' /* внутри просто делаем ёкая чуть ярче */} {
+    filter: brightness(1.06);
+  }
 
   ${(props) =>
     props.$state === "dissolving" &&
@@ -68,40 +97,35 @@ export const EntityWrapper = styled.div`
 `
 
 export const EntityCircle = styled.div`
-  width: ${(props) => 50 + props.$threatLevel * 10}px;
-  height: ${(props) => 50 + props.$threatLevel * 10}px;
-  border-radius: 50%;
+  /* Контейнер без круга – просто область для спрайта */
+  width: ${(props) => (56 + props.$threatLevel * 6) * 1.3}px;
+  height: ${(props) => (56 + props.$threatLevel * 6) * 1.3}px;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: ${(props) =>
-    props.$state === "angry"
-      ? "radial-gradient(circle, rgba(255,51,102,0.3) 0%, rgba(255,51,102,0.1) 70%)"
-      : "radial-gradient(circle, rgba(0,255,136,0.2) 0%, rgba(0,255,136,0.05) 70%)"};
-  border: 2px solid ${(props) => (props.$state === "angry" ? "#ff3366" : "#00ff88")};
-  animation: ${(props) => (props.$state === "angry" ? angryGlow : glow)} 2s ease-in-out infinite;
-  backdrop-filter: blur(4px);
   position: relative;
-  overflow: hidden;
   pointer-events: none;
+  background: transparent;
 
   img {
-    width: 80%;
-    height: 80%;
+    width: 100%;
+    height: 100%;
     object-fit: contain;
     pointer-events: none;
     user-select: none;
+    /* Без дополнительной тени под ними */
+    filter: none;
   }
 
-  &:hover {
-    transform: scale(1.1);
-    border-color: ${(props) => (props.$state === "angry" ? "#ff6699" : "#66ffaa")};
+  @media (max-width: 768px) {
+    width: ${(props) => (56 + props.$threatLevel * 6) * 1.0}px;
+    height: ${(props) => (56 + props.$threatLevel * 6) * 1.0}px;
   }
 `
 
 export const EntityLabel = styled.div`
   position: absolute;
-  bottom: -25px;
+  bottom: -14px;
   left: 50%;
   transform: translateX(-50%);
   background: rgba(10, 10, 15, 0.9);
@@ -116,22 +140,13 @@ export const EntityLabel = styled.div`
   pointer-events: none;
 `
 
-export const ThreatIndicator = styled.div`
-  position: absolute;
-  top: -8px;
-  right: -8px;
-  width: 20px;
-  height: 20px;
-  border-radius: 50%;
-  background: ${(props) => {
-    if (props.$level >= 4) return "#ff3366"
-    if (props.$level >= 3) return "#ffaa00"
-    return "#00ff88"
+export const ThreatLevelText = styled.span`
+  font-weight: 600;
+  color: ${(props) => {
+    if (props.$level === 6) return "#FCD34D";
+    if (props.$level >= 4) return "#ff3366";
+    if (props.$level >= 3) return "#ffaa00";
+    if (props.$level === 2) return "#64c8ff";
+    return "#00ff88";
   }};
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 10px;
-  font-weight: bold;
-  color: #0a0a0f;
 `

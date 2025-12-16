@@ -1,0 +1,66 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="collectorGhostBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FCE4EC;stop-opacity:1" />
+      <stop offset="60%" style="stop-color:#F8BBD0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E91E63;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="collectorGhostGlow">
+      <stop offset="0%" style="stop-color:#F8BBD0;stop-opacity:0.9" />
+      <stop offset="50%" style="stop-color:#F48FB1;stop-opacity:0.5" />
+      <stop offset="100%" style="stop-color:#AD1457;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Свечение -->
+  <circle cx="32" cy="30" r="23" fill="url(#collectorGhostGlow)"/>
+
+  <!-- Платье с рваными краями -->
+  <path
+    d="M22 22
+       Q22 18 26 16
+       Q32 14 38 16
+       Q42 18 42 22
+       Q43 30 41 35
+       Q39 40 36 42
+       Q33 44 30 43
+       Q27 42 25 40
+       Q23 38 22 34
+       Q21 30 22 22Z"
+    fill="url(#collectorGhostBody)"/>
+
+  <!-- Рваный низ -->
+  <path
+    d="M24 38
+       Q26 40 28 41
+       Q30 42 32 41
+       Q34 42 36 41
+       Q38 40 40 38
+       Q36 40 34 39.5
+       Q32 41 30 39.5
+       Q28 41 26 39.5Z"
+    fill="#E91E63"/>
+
+  <!-- Фигурка в руке -->
+  <rect x="40" y="28" width="4" height="6" rx="0.5" fill="#FFEB3B"/>
+  <circle cx="42" cy="30" r="1" fill="#E91E63"/>
+
+  <!-- Лицо -->
+  <circle cx="28" cy="24" r="2.5" fill="#880E4F"/>
+  <circle cx="36" cy="24" r="2.5" fill="#880E4F"/>
+  <circle cx="27.5" cy="23.6" r="1" fill="#FFFFFF"/>
+  <circle cx="35.5" cy="23.6" r="1" fill="#FFFFFF"/>
+
+  <!-- Грустное выражение -->
+  <path d="M29 29.5 Q32 28 35 29.5" stroke="#880E4F" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Руки-призраки -->
+  <path d="M22 26 Q18 28 18 32 Q20 30 22 29" fill="#F8BBD0"/>
+  <path d="M42 26 Q46 28 46 32 Q44 30 42 29" fill="#F8BBD0"/>
+</svg>
+
+
+
+
+
+

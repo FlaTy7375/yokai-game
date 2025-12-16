@@ -1,0 +1,63 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyWatcherBodyAngry" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#CE93D8;stop-opacity:1" />
+      <stop offset="55%" style="stop-color:#8E24AA;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4A148C;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="skyWatcherGlowAngry">
+      <stop offset="0%" style="stop-color:#BA68C8;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#7B1FA2;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#4A148C;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Свечение (более яркое) -->
+  <circle cx="32" cy="30" r="25" fill="url(#skyWatcherGlowAngry)"/>
+
+  <!-- Крылья (расправленные, агрессивные) -->
+  <path d="M16 28 Q10 30 10 36 Q14 38 18 35 Z" fill="#BA68C8"/>
+  <path d="M48 28 Q54 30 54 36 Q50 38 46 35 Z" fill="#BA68C8"/>
+
+  <!-- Тело -->
+  <path
+    d="M24 26
+       Q24 21 28 19
+       Q32 18 36 19
+       Q40 21 40 26
+       Q40 32 37.5 36
+       Q35 40 32 40
+       Q29 40 26.5 36
+       Q24 32 24 26Z"
+    fill="url(#skyWatcherBodyAngry)"/>
+
+  <!-- Ноги -->
+  <path d="M28 40 Q27 44 28 48 Q30 48 31 46 Q30.5 44 30.5 40Z" fill="#4A148C"/>
+  <path d="M36 40 Q37 44 36 48 Q34 48 33 46 Q33.5 44 33.5 40Z" fill="#4A148C"/>
+
+  <!-- Длинный нос (более агрессивный) -->
+  <path d="M32 25 L38 26 Q40 26 40 24 Q38 22.5 35.5 23.2 Z" fill="#D32F2F"/>
+
+  <!-- Лицо (злое) -->
+  <circle cx="29" cy="24.5" r="2.6" fill="#212121"/>
+  <ellipse cx="26.8" cy="24.2" rx="0.9" ry="0.6" fill="#FF1744"/>
+
+  <!-- Бровь (нахмуренная) -->
+  <path d="M26 22 Q28.5 20.5 31 22" stroke="#4A148C" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Неоновая повязка на лбу (мигающая) -->
+  <rect x="24.5" y="21" width="9" height="1.6" rx="0.8" fill="#FF1744"/>
+
+  <!-- Посох-антенна (с искрами) -->
+  <rect x="19" y="22" width="1.6" height="18" rx="0.7" fill="#CFD8DC"/>
+  <circle cx="19.8" cy="21" r="2.5" fill="#FF1744" opacity="0.9"/>
+  <path d="M19.8 18.5 L19.8 16" stroke="#FFEB3B" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M18.3 18.5 L17 17.5" stroke="#FFEB3B" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M21.3 18.5 L22.5 17.5" stroke="#FFEB3B" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
+
+
+
+
+
+

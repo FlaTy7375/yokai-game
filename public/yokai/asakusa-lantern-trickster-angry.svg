@@ -1,0 +1,75 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lanternTricksterBodyAngry" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFE082;stop-opacity:1" />
+      <stop offset="55%" style="stop-color:#FFB300;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF6F00;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="lanternTricksterGlowAngry">
+      <stop offset="0%" style="stop-color:#FFD54F;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FFA000;stop-opacity:0.7" />
+      <stop offset="100%" style="stop-color:#FF6F00;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Свечение (ярче и агрессивнее) -->
+  <circle cx="32" cy="30" r="25" fill="url(#lanternTricksterGlowAngry)"/>
+
+  <!-- Тело -->
+  <path
+    d="M24 28
+       Q24 24 28 22
+       Q32 21 36 22
+       Q40 24 40 28
+       Q40 34 37.5 38
+       Q35 41 32 41
+       Q29 41 26.5 38
+       Q24 34 24 28Z"
+    fill="url(#lanternTricksterBodyAngry)"/>
+
+  <!-- Голова -->
+  <path
+    d="M26 22
+       Q27.5 19 30.5 18
+       Q33.5 17 36.5 18
+       Q38.5 19 40 22
+       Q40 25.5 38 27.5
+       Q34.5 30 30.5 28.5
+       Q27.5 27.5 26 24.5Z"
+    fill="url(#lanternTricksterBodyAngry)"/>
+
+  <!-- Уши (растрёпанные) -->
+  <path d="M28 20 L26 16 L30 18 Z" fill="#FF6F00"/>
+  <path d="M36 20 L38 16 L34 18 Z" fill="#FF6F00"/>
+
+  <!-- Маска вокруг глаз -->
+  <path d="M25 23 Q27 21 29 23 Q27 25 25 23Z" fill="#212121"/>
+  <path d="M35 23 Q37 21 39 23 Q37 25 35 23Z" fill="#212121"/>
+
+  <!-- Глаза (злые) -->
+  <circle cx="29" cy="24.5" r="2.2" fill="#FFFFFF"/>
+  <circle cx="35" cy="24.5" r="2.2" fill="#FFFFFF"/>
+  <circle cx="28.8" cy="24.3" r="1.3" fill="#FF6F00"/>
+  <circle cx="34.8" cy="24.3" r="1.3" fill="#FF6F00"/>
+
+  <!-- Нос -->
+  <circle cx="32" cy="26.5" r="1.3" fill="#3E2723"/>
+
+  <!-- Злой рот -->
+  <path d="M30 29 Q32 31.5 34 29" stroke="#3E2723" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+
+  <!-- Лапы (с когтями) -->
+  <path d="M27 41 Q26 45 27 49 Q29 49 30 47 Q29.5 45 29.5 41Z" fill="#FF6F00"/>
+  <path d="M37 41 Q38 45 37 49 Q35 49 34 47 Q34.5 45 34.5 41Z" fill="#FF6F00"/>
+  <path d="M27 49 L26 51" stroke="#212121" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M37 49 L38 51" stroke="#212121" stroke-width="1.6" stroke-linecap="round"/>
+
+  <!-- Фонарь (перекошенный, ярко-неоновый) -->
+  <path d="M41 25 L44 27 L44 31 L41 29Z" fill="#FFEB3B"/>
+  <circle cx="42.5" cy="28" r="1.2" fill="#FF3D00"/>
+  <path d="M42.5 26.5 L42.5 27.5" stroke="#FF3D00" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Искры от фонаря -->
+  <path d="M45 26 L47 25" stroke="#FFF59D" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M45 30 L47 31" stroke="#FFF59D" stroke-width="1.2" stroke-linecap="round"/>
+</svg>

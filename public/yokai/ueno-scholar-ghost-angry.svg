@@ -1,0 +1,71 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="scholarGhostBodyAngry" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#90A4AE;stop-opacity:1" />
+      <stop offset="60%" style="stop-color:#546E7A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#263238;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="scholarGhostGlowAngry">
+      <stop offset="0%" style="stop-color:#78909C;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#455A64;stop-opacity:0.7" />
+      <stop offset="100%" style="stop-color:#212121;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Свечение -->
+  <circle cx="32" cy="30" r="25" fill="url(#scholarGhostGlowAngry)"/>
+
+  <!-- Платье -->
+  <path
+    d="M22 22
+       Q22 18 26 16
+       Q32 14 38 16
+       Q42 18 42 22
+       Q43 30 41 35
+       Q39 40 36 42
+       Q33 44 30 43
+       Q27 42 25 40
+       Q23 38 22 34
+       Q21 30 22 22Z"
+    fill="url(#scholarGhostBodyAngry)"/>
+
+  <!-- Рваный низ -->
+  <path
+    d="M24 38
+       Q26 40 28 41
+       Q30 42 32 41
+       Q34 42 36 41
+       Q38 40 40 38
+       Q36 40 34 39.5
+       Q32 41 30 39.5
+       Q28 41 26 39.5Z"
+    fill="#263238"/>
+
+  <!-- Очки (треснувшие) -->
+  <rect x="26" y="23" width="6" height="2.5" rx="1" fill="#212121"/>
+  <circle cx="28" cy="24.25" r="1.2" fill="#FF1744" opacity="0.8"/>
+  <circle cx="30" cy="24.25" r="1.2" fill="#FF1744" opacity="0.8"/>
+  <path d="M28 23.5 L30 25" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+
+  <!-- Лицо (злое) -->
+  <circle cx="28" cy="24" r="2.8" fill="#212121" opacity="0.95"/>
+  <circle cx="36" cy="24" r="2.8" fill="#212121" opacity="0.95"/>
+  <ellipse cx="27.5" cy="23.6" rx="1.2" ry="0.8" fill="#FF1744"/>
+  <ellipse cx="35.5" cy="23.6" rx="1.2" ry="0.8" fill="#FF1744"/>
+
+  <!-- Злой рот -->
+  <path d="M29 30 Q32 32.5 35 30" stroke="#212121" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+
+  <!-- Руки-призраки с книгами (разорванными) -->
+  <path d="M22 26 Q18 28 18 32 Q20 30 22 29" fill="#546E7A"/>
+  <path d="M42 26 Q46 28 46 32 Q44 30 42 29" fill="#546E7A"/>
+  <rect x="17" y="28" width="3" height="4" rx="0.5" fill="#212121"/>
+  <rect x="44" y="28" width="3" height="4" rx="0.5" fill="#212121"/>
+  <path d="M18 29 L19.5 31" stroke="#FF1744" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M45 29 L46.5 31" stroke="#FF1744" stroke-width="1.2" stroke-linecap="round"/>
+</svg>
+
+
+
+
+

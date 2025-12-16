@@ -1,0 +1,70 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shinjukuYureiBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#E0F7FA;stop-opacity:1" />
+      <stop offset="60%" style="stop-color:#B2EBF2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#80DEEA;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="shinjukuYureiGlow">
+      <stop offset="0%" style="stop-color:#B2EBF2;stop-opacity:0.9" />
+      <stop offset="50%" style="stop-color:#00E5FF;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#00ACC1;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Свечение -->
+  <circle cx="32" cy="30" r="23" fill="url(#shinjukuYureiGlow)"/>
+
+  <!-- Плавящееся платье-простыня -->
+  <path
+    d="M22 22
+       Q22 18 26 16
+       Q32 14 38 16
+       Q42 18 42 22
+       Q43 30 41 35
+       Q39 40 36 42
+       Q33 44 30 43
+       Q27 42 25 40
+       Q23 38 22 34
+       Q21 30 22 22Z"
+    fill="url(#shinjukuYureiBody)"/>
+
+  <!-- Рваный низ -->
+  <path
+    d="M24 38
+       Q26 40 28 41
+       Q30 42 32 41
+       Q34 42 36 41
+       Q38 40 40 38
+       Q36 40 34 39.5
+       Q32 41 30 39.5
+       Q28 41 26 39.5Z"
+    fill="#80DEEA"/>
+
+  <!-- Маленький кейс призрачный -->
+  <rect x="40" y="30" width="7" height="6" rx="1" fill="rgba(10,25,41,0.8)"/>
+  <rect x="41" y="29" width="5" height="1.5" rx="0.7" fill="#CFD8DC"/>
+
+  <!-- Лицо -->
+  <circle cx="28" cy="24" r="2.4" fill="#263238" opacity="0.9"/>
+  <circle cx="36" cy="24" r="2.4" fill="#263238" opacity="0.9"/>
+  <circle cx="27.5" cy="23.6" r="0.9" fill="#FFFFFF"/>
+  <circle cx="35.5" cy="23.6" r="0.9" fill="#FFFFFF"/>
+
+  <!-- Тёмные круги под глазами -->
+  <ellipse cx="28" cy="26.5" rx="2.4" ry="1.1" fill="#37474F" opacity="0.7"/>
+  <ellipse cx="36" cy="26.5" rx="2.4" ry="1.1" fill="#37474F" opacity="0.7"/>
+
+  <!-- Грусть-улыбка (выгоревшая) -->
+  <path d="M29 29.5 Q32 31 35 29.5" stroke="#37474F" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+
+  <!-- Руки-призраки -->
+  <path d="M22 26 Q18 28 18 32 Q20 30 22 29" fill="#B2EBF2"/>
+  <path d="M42 26 Q46 28 46 32 Q44 30 42 29" fill="#B2EBF2"/>
+</svg>
+
+
+
+
+
+

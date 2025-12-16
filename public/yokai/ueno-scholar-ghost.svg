@@ -1,0 +1,68 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="scholarGhostBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#B0BEC5;stop-opacity:1" />
+      <stop offset="60%" style="stop-color:#546E7A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#37474F;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="scholarGhostGlow">
+      <stop offset="0%" style="stop-color:#90A4AE;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#455A64;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#263238;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Свечение -->
+  <circle cx="32" cy="30" r="25" fill="url(#scholarGhostGlow)"/>
+
+  <!-- Платье -->
+  <path
+    d="M22 22
+       Q22 18 26 16
+       Q32 14 38 16
+       Q42 18 42 22
+       Q43 30 41 35
+       Q39 40 36 42
+       Q33 44 30 43
+       Q27 42 25 40
+       Q23 38 22 34
+       Q21 30 22 22Z"
+    fill="url(#scholarGhostBody)"/>
+
+  <!-- Рваный низ -->
+  <path
+    d="M24 38
+       Q26 40 28 41
+       Q30 42 32 41
+       Q34 42 36 41
+       Q38 40 40 38
+       Q36 40 34 39.5
+       Q32 41 30 39.5
+       Q28 41 26 39.5Z"
+    fill="#37474F"/>
+
+  <!-- Очки -->
+  <rect x="26" y="23" width="6" height="2.5" rx="1" fill="#212121"/>
+  <circle cx="28" cy="24.25" r="1.2" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="30" cy="24.25" r="1.2" fill="#FFFFFF" opacity="0.7"/>
+
+  <!-- Лицо -->
+  <circle cx="28" cy="24" r="2.7" fill="#263238" opacity="0.95"/>
+  <circle cx="36" cy="24" r="2.7" fill="#263238" opacity="0.95"/>
+  <ellipse cx="27.5" cy="23.6" rx="1.1" ry="0.7" fill="#FFFFFF"/>
+  <ellipse cx="35.5" cy="23.6" rx="1.1" ry="0.7" fill="#FFFFFF"/>
+
+  <!-- Рот (улыбка) -->
+  <path d="M29 30 Q32 32 35 30" stroke="#263238" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Руки-призраки с книгами -->
+  <path d="M22 26 Q18 28 18 32 Q20 30 22 29" fill="#546E7A"/>
+  <path d="M42 26 Q46 28 46 32 Q44 30 42 29" fill="#546E7A"/>
+  <rect x="17" y="28" width="3" height="4" rx="0.5" fill="#212121"/>
+  <rect x="44" y="28" width="3" height="4" rx="0.5" fill="#212121"/>
+</svg>
+
+
+
+
+

@@ -1,0 +1,48 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Злой КОДАМА: дух с более тёмным бирюзовым и нахмуренным лицом -->
+  <defs>
+    <linearGradient id="kodamaBodyAngry" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#E0F2F1;stop-opacity:1" />
+      <stop offset="60%" style="stop-color:#4DB6AC;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00897B;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="kodamaGlowAngry">
+      <stop offset="0%" style="stop-color:#B2DFDB;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#00897B;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <circle cx="32" cy="30" r="22" fill="url(#kodamaGlowAngry)"/>
+
+  <rect x="29" y="38" width="6" height="10" rx="3" fill="#5D4037"/>
+
+  <path d="M24 24 Q22 20 26 18 Q30 20 28 24Z" fill="#66BB6A"/>
+  <path d="M40 24 Q42 20 38 18 Q34 20 36 24Z" fill="#66BB6A"/>
+
+  <path
+    d="M22 24
+       Q22 18 32 18
+       Q42 18 42 24
+       Q42 30 38 34
+       Q36 36 32 38
+       Q28 36 26 34
+       Q22 30 22 24Z"
+    fill="url(#kodamaBodyAngry)"/>
+
+  <!-- Глаза строже -->
+  <path d="M26.5 26 Q28 24.8 29.5 26 Q28 27.3 26.5 26Z" fill="#004D40"/>
+  <path d="M34.5 26 Q36 24.8 37.5 26 Q36 27.3 34.5 26Z" fill="#004D40"/>
+
+  <!-- Рот вниз -->
+  <path d="M28 31 Q32 29 36 31" stroke="#00695C" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+</svg>
+
+
+
+
+
+
+
+
+
+

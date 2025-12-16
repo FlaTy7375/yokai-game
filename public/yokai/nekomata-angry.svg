@@ -1,0 +1,44 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Злая НЭКОМАТА: кошка с узкими глазами и клыками -->
+  <defs>
+    <linearGradient id="nekoBodyAngry" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#F3E5F5;stop-opacity:1" />
+      <stop offset="60%" style="stop-color:#AB47BC;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7B1FA2;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="nekoGlowAngry">
+      <stop offset="0%" style="stop-color:#E1BEE7;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#7B1FA2;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <circle cx="32" cy="30" r="22" fill="url(#nekoGlowAngry)"/>
+
+  <ellipse cx="32" cy="38" rx="10" ry="8" fill="url(#nekoBodyAngry)"/>
+  <circle cx="32" cy="26" r="9" fill="url(#nekoBodyAngry)"/>
+
+  <path d="M27 21 L25 17 L29 19 Z" fill="#8E24AA"/>
+  <path d="M37 21 L39 17 L35 19 Z" fill="#8E24AA"/>
+
+  <path d="M24 36 Q18 36 16 40 Q20 42 24 40Z" fill="#BA68C8"/>
+  <path d="M40 36 Q46 36 48 40 Q44 42 40 40Z" fill="#BA68C8"/>
+
+  <!-- Прищуренные зелёные глаза -->
+  <path d="M27.2 26 Q29 24.8 30.8 26 Q29 27.3 27.2 26Z" fill="#004D40"/>
+  <path d="M33.2 26 Q35 24.8 36.8 26 Q35 27.3 33.2 26Z" fill="#004D40"/>
+
+  <!-- Злой рот с клыками -->
+  <path d="M29 31 Q32 29.2 35 31" stroke="#4A148C" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+  <path d="M30.5 30.7 L31.3 32.2 L32 30.7Z" fill="#FFFFFF"/>
+  <path d="M33.5 30.7 L32.7 32.2 L32 30.7Z" fill="#FFFFFF"/>
+</svg>
+
+
+
+
+
+
+
+
+
+

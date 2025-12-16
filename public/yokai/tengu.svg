@@ -1,115 +1,70 @@
 <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
+    <!-- Фиолетовый градиент тела -->
     <linearGradient id="tenguBody" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" style="stop-color:#1a0a0a;stop-opacity:1" />
-      <stop offset="50%" style="stop-color:#0a0a0f;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#000000;stop-opacity:1" />
+      <stop offset="0%" style="stop-color:#EDE7F6;stop-opacity:1" />
+      <stop offset="60%" style="stop-color:#9575CD;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#5E35B1;stop-opacity:1" />
     </linearGradient>
-    <linearGradient id="tenguWing" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#2a1a1a;stop-opacity:0.95" />
-      <stop offset="50%" style="stop-color:#1a0a0a;stop-opacity:0.9" />
-      <stop offset="100%" style="stop-color:#0a0a0f;stop-opacity:0.85" />
-    </linearGradient>
-    <radialGradient id="tenguEye">
-      <stop offset="0%" style="stop-color:#FF0000;stop-opacity:1" />
-      <stop offset="50%" style="stop-color:#CC0000;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#8B0000;stop-opacity:1" />
+    <!-- Фиолетовое свечение -->
+    <radialGradient id="tenguGlow">
+      <stop offset="0%" style="stop-color:#B39DDB;stop-opacity:0.7" />
+      <stop offset="100%" style="stop-color:#5E35B1;stop-opacity:0" />
     </radialGradient>
-    <filter id="tenguGlow">
-      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
-      <feMerge>
-        <feMergeNode in="coloredBlur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
   </defs>
-  
-  <!-- Крылья - большие, темные и демонические -->
-  <path d="M6 18 Q0 12 2 28 Q4 40 14 34 Q12 28 14 22" fill="url(#tenguWing)" opacity="0.95"/>
-  <path d="M58 18 Q64 12 62 28 Q60 40 50 34 Q52 28 50 22" fill="url(#tenguWing)" opacity="0.95"/>
-  
-  <!-- Детали крыльев - более демонические -->
-  <path d="M8 20 Q4 16 4 24 Q6 30 10 26" fill="#000000" opacity="0.9"/>
-  <path d="M56 20 Q60 16 60 24 Q58 30 54 26" fill="#000000" opacity="0.9"/>
-  
-  <!-- Перья - острые и зловещие -->
-  <path d="M4 24 L6 22 L4 20" stroke="#1a0a0a" stroke-width="2" fill="none"/>
-  <path d="M6 26 L8 24 L6 22" stroke="#1a0a0a" stroke-width="2" fill="none"/>
-  <path d="M8 28 L10 26 L8 24" stroke="#1a0a0a" stroke-width="2" fill="none"/>
-  <path d="M60 24 L58 22 L60 20" stroke="#1a0a0a" stroke-width="2" fill="none"/>
-  <path d="M58 26 L56 24 L58 22" stroke="#1a0a0a" stroke-width="2" fill="none"/>
-  <path d="M56 28 L54 26 L56 24" stroke="#1a0a0a" stroke-width="2" fill="none"/>
-  
-  <!-- Тело - темное и мускулистое -->
-  <ellipse cx="32" cy="32" rx="13" ry="17" fill="url(#tenguBody)"/>
-  <ellipse cx="32" cy="32" rx="11" ry="15" fill="#1a0a0a" opacity="0.9"/>
-  
-  <!-- Мускулы на теле -->
-  <ellipse cx="28" cy="30" rx="3" ry="2" fill="#000000" opacity="0.4"/>
-  <ellipse cx="36" cy="30" rx="3" ry="2" fill="#000000" opacity="0.4"/>
-  
-  <!-- Голова - демоническая -->
-  <circle cx="32" cy="18" r="11" fill="#000000"/>
-  <circle cx="32" cy="18" r="9" fill="#1a0a0a"/>
-  
-  <!-- Длинный красный нос - более зловещий -->
-  <ellipse cx="32" cy="20" rx="3" ry="10" fill="#8B0000"/>
-  <ellipse cx="32" cy="20" rx="2.5" ry="9" fill="#DC143C"/>
-  <ellipse cx="32" cy="20" rx="2" ry="8" fill="#FF0000"/>
-  <ellipse cx="32" cy="18" rx="1.5" ry="2.5" fill="#4B0000"/>
-  <!-- Ноздри -->
-  <circle cx="30" cy="16" r="1" fill="#000"/>
-  <circle cx="34" cy="16" r="1" fill="#000"/>
-  
-  <!-- Глаза - красные и злые -->
-  <ellipse cx="28" cy="16" rx="3.5" ry="4.5" fill="url(#tenguEye)" filter="url(#tenguGlow)"/>
-  <ellipse cx="36" cy="16" rx="3.5" ry="4.5" fill="url(#tenguEye)" filter="url(#tenguGlow)"/>
-  <ellipse cx="28" cy="16" rx="2.5" ry="3.5" fill="#FF3333"/>
-  <ellipse cx="36" cy="16" rx="2.5" ry="3.5" fill="#FF3333"/>
-  <ellipse cx="28" cy="16" rx="1.5" ry="2" fill="#000"/>
-  <ellipse cx="36" cy="16" rx="1.5" ry="2" fill="#000"/>
-  <ellipse cx="28.5" cy="15.5" rx="0.5" ry="0.8" fill="#FFF"/>
-  <ellipse cx="36.5" cy="15.5" rx="0.5" ry="0.8" fill="#FFF"/>
-  
-  <!-- Брови - злые и нахмуренные -->
-  <path d="M24 12 Q26 8 30 12" stroke="#000" stroke-width="3" fill="none" stroke-linecap="round"/>
-  <path d="M34 12 Q36 8 40 12" stroke="#000" stroke-width="3" fill="none" stroke-linecap="round"/>
-  
-  <!-- Рот - злой с клыками -->
-  <path d="M28 24 Q32 28 36 24" stroke="#000" stroke-width="2.5" fill="none"/>
-  <path d="M30 24 L32 26 L34 24" fill="#000"/>
-  <path d="M26 26 L28 24 L26 22" fill="#FFF"/>
-  <path d="M38 26 L36 24 L38 22" fill="#FFF"/>
-  
-  <!-- Руки - мускулистые с когтями -->
-  <ellipse cx="20" cy="30" rx="6" ry="10" fill="url(#tenguBody)"/>
-  <ellipse cx="20" cy="30" rx="5" ry="8" fill="#1a0a0a"/>
-  <ellipse cx="44" cy="30" rx="6" ry="10" fill="url(#tenguBody)"/>
-  <ellipse cx="44" cy="30" rx="5" ry="8" fill="#1a0a0a"/>
-  
-  <!-- Когти -->
-  <path d="M16 36 L14 40 L16 38" fill="#2a1a1a" stroke="#000" stroke-width="1"/>
-  <path d="M18 36 L16 40 L18 38" fill="#2a1a1a" stroke="#000" stroke-width="1"/>
-  <path d="M20 36 L18 40 L20 38" fill="#2a1a1a" stroke="#000" stroke-width="1"/>
-  <path d="M48 36 L50 40 L48 38" fill="#2a1a1a" stroke="#000" stroke-width="1"/>
-  <path d="M46 36 L48 40 L46 38" fill="#2a1a1a" stroke="#000" stroke-width="1"/>
-  <path d="M44 36 L46 40 L44 38" fill="#2a1a1a" stroke="#000" stroke-width="1"/>
-  
-  <!-- Ноги - сильные и демонические -->
-  <ellipse cx="26" cy="50" rx="5" ry="7" fill="#000000"/>
-  <ellipse cx="38" cy="50" rx="5" ry="7" fill="#000000"/>
-  
-  <!-- Когти на ногах -->
-  <path d="M24 54 L22 58 L24 56" fill="#1a0a0a" stroke="#000" stroke-width="1"/>
-  <path d="M26 54 L24 58 L26 56" fill="#1a0a0a" stroke="#000" stroke-width="1"/>
-  <path d="M28 54 L26 58 L28 56" fill="#1a0a0a" stroke="#000" stroke-width="1"/>
-  <path d="M40 54 L42 58 L40 56" fill="#1a0a0a" stroke="#000" stroke-width="1"/>
-  <path d="M38 54 L40 58 L38 56" fill="#1a0a0a" stroke="#000" stroke-width="1"/>
-  <path d="M36 54 L38 58 L36 56" fill="#1a0a0a" stroke="#000" stroke-width="1"/>
-  
-  <!-- Аура зла -->
-  <circle cx="32" cy="30" r="20" fill="#8B0000" opacity="0.1"/>
-  
-  <!-- Тень -->
-  <ellipse cx="32" cy="58" rx="15" ry="3" fill="#000" opacity="0.4"/>
+
+  <!-- Свечение -->
+  <circle cx="32" cy="30" r="22" fill="url(#tenguGlow)"/>
+
+
+  <!-- Широкие крылья -->
+  <path
+    d="M10 30
+       Q14 24 22 24
+       Q20 30 20 34
+       Q16 36 12 34Z"
+    fill="#7E57C2"/>
+  <path
+    d="M54 30
+       Q50 24 42 24
+       Q44 30 44 34
+       Q48 36 52 34Z"
+    fill="#7E57C2"/>
+
+  <!-- Тело-птица -->
+  <path
+    d="M24 26
+       Q26 22 32 22
+       Q38 22 40 26
+       Q42 30 40 36
+       Q38 40 32 42
+       Q26 40 24 36
+       Q22 30 24 26Z"
+    fill="url(#tenguBody)"/>
+
+  <!-- Ноги -->
+  <path d="M30 42 Q30 48 29 52 Q30 52 32 51 Q33 48 33 42Z" fill="#4E342E"/>
+  <path d="M34 42 Q34 48 35 52 Q34 52 32 51 Q31 48 31 42Z" fill="#4E342E"/>
+
+  <!-- Длинный красный нос -->
+  <path
+    d="M31 26
+       Q30 28 30 30
+       Q31 33 32 33
+       Q33 33 34 30
+       Q34 28 33 26Z"
+    fill="#EF5350"/>
+
+  <!-- Глаза -->
+  <circle cx="28" cy="26" r="3" fill="#1B0B2B"/>
+  <circle cx="36" cy="26" r="3" fill="#1B0B2B"/>
+  <circle cx="27.3" cy="25.5" r="1" fill="#FFFFFF"/>
+  <circle cx="35.3" cy="25.5" r="1" fill="#FFFFFF"/>
+
+  <!-- Брови -->
+  <path d="M25 24 Q28 22 31 24" stroke="#311B92" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+  <path d="M33 24 Q36 22 39 24" stroke="#311B92" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+
+  <!-- Рот -->
+  <path d="M28 32 Q32 34 36 32" stroke="#311B58" stroke-width="1.6" stroke-linecap="round" fill="none"/>
 </svg>

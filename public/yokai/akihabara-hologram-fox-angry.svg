@@ -1,0 +1,76 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="hologramFoxBodyAngry" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4FC3F7;stop-opacity:1" />
+      <stop offset="55%" style="stop-color:#0277BD;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#01579B;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="hologramFoxGlowAngry">
+      <stop offset="0%" style="stop-color:#29B6F6;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#0288D1;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#01579B;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Свечение -->
+  <circle cx="32" cy="30" r="25" fill="url(#hologramFoxGlowAngry)"/>
+
+  <!-- Хвосты (искаженные, как глюк) -->
+  <path d="M18 34 Q12 32 10 38 Q14 40 18 40 Z" fill="#0288D1" opacity="0.8"/>
+  <path d="M22 36 Q16 34 14 40 Q18 42 22 42 Z" fill="#4FC3F7" opacity="0.8"/>
+  <path d="M46 34 Q52 32 54 38 Q50 40 46 40 Z" fill="#0288D1" opacity="0.8"/>
+  <path d="M42 36 Q48 34 50 40 Q46 42 42 42 Z" fill="#4FC3F7" opacity="0.8"/>
+
+  <!-- Тело -->
+  <path
+    d="M24 30
+       Q26 26 32 26
+       Q38 26 40 30
+       Q42 34 40 38
+       Q36 40 32 40
+       Q28 40 24 38
+       Q22 34 24 30Z"
+    fill="url(#hologramFoxBodyAngry)"/>
+
+  <!-- Голова -->
+  <path
+    d="M26 24
+       Q28 20 32 20
+       Q36 20 38 24
+       Q38 28 36 30
+       Q32 32 28 30
+       Q26 28 26 24Z"
+    fill="url(#hologramFoxBodyAngry)"/>
+
+  <!-- Уши -->
+  <path d="M28 22 L26 18 L30 20 Z" fill="#01579B"/>
+  <path d="M36 22 L38 18 L34 20 Z" fill="#01579B"/>
+
+  <!-- Лапы -->
+  <path d="M26 40 Q25 44 26 48 Q28 48 29 46 Q28 44 28 40Z" fill="#01579B"/>
+  <path d="M38 40 Q39 44 38 48 Q36 48 35 46 Q36 44 36 40Z" fill="#01579B"/>
+
+  <!-- Глаза (злые, как экран с ошибкой) -->
+  <rect x="27" y="25" width="4" height="2.2" rx="1" fill="#FF1744"/>
+  <rect x="33" y="25" width="4" height="2.2" rx="1" fill="#FF1744"/>
+  <rect x="27.5" y="25.5" width="1.2" height="1.2" fill="#212121"/>
+  <rect x="33.5" y="25.5" width="1.2" height="1.2" fill="#212121"/>
+
+  <!-- Нос и злой рот -->
+  <circle cx="32" cy="29.5" r="1.2" fill="#3E2723"/>
+  <path d="M30 32 Q32 34.5 34 32" stroke="#5D4037" stroke-width="2" stroke-linecap="round" fill="none"/>
+
+  <!-- Пиксельные звездочки (более яркие) -->
+  <rect x="27" y="28" width="1.5" height="1.5" fill="#FFEB3B"/>
+  <rect x="35" y="28" width="1.5" height="1.5" fill="#FFEB3B"/>
+
+  <!-- Глюки (символ ошибки) -->
+  <path d="M24 26 L26 28" stroke="#FF1744" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M40 26 L38 28" stroke="#FF1744" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
+
+
+
+
+
+

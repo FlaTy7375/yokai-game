@@ -43,7 +43,7 @@ export function StatusPanel({ activeCount, capturedCount, angryCount, logs }) {
           </LogEntry>
         ) : (
           logs.map((log) => (
-            <LogEntry key={log.id} $type={log.type}>
+            <LogEntry key={log.id} $type={log.type} $threatLevel={log.threatLevel}>
               <LogTime>[{log.time}]</LogTime>
               {log.imagePath && (
                 <img 
@@ -59,5 +59,14 @@ export function StatusPanel({ activeCount, capturedCount, angryCount, logs }) {
     </PanelContainer>
   )
 }
+
+
+
+
+
+
+
+
+
 
 

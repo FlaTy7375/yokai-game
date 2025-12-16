@@ -16,6 +16,11 @@ export const PanelContainer = styled.div`
   display: flex;
   flex-direction: column;
   overflow: hidden;
+
+  @media (max-width: 768px) {
+    height: auto;
+    max-height: 55vh;
+  }
 `
 
 export const PanelHeader = styled.div`
@@ -90,6 +95,10 @@ export const LogContainer = styled.div`
   border-radius: 6px;
   padding: 12px;
 
+  @media (max-width: 768px) {
+    max-height: 35vh;
+  }
+
   &::-webkit-scrollbar {
     width: 6px;
   }
@@ -111,6 +120,10 @@ export const LogEntry = styled.div`
   letter-spacing: 0 !important;
   line-height: 1.4;
   color: ${(props) => {
+    // Если есть уровень угрозы 6, используем золотой цвет
+    if (props.$threatLevel === 6) {
+      return "#FCD34D"
+    }
     switch (props.$type) {
       case "capture":
         return "#00ff88"
@@ -118,6 +131,8 @@ export const LogEntry = styled.div`
         return "#ff3366"
       case "spawn":
         return "#ffaa00"
+      default:
+        return "#e5e5e5"
     }
   }};
   border-bottom: 1px solid rgba(42, 42, 62, 0.5);

@@ -33,10 +33,14 @@ export default function RootLayout({ children }) {
     <html lang="ru">
       <body className={`${inter.variable} font-sans antialiased`}>
         <StyledComponentsRegistry>{children}</StyledComponentsRegistry>
-        <Analytics />
+        {process.env.NODE_ENV === "production" && <Analytics />}
       </body>
     </html>
   )
 }
+
+
+
+
 
 

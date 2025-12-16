@@ -1,71 +1,60 @@
 <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
+    <!-- Ярко-красный градиент тела -->
     <linearGradient id="oniBody" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" style="stop-color:#FF1744;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#B71C1C;stop-opacity:1" />
+      <stop offset="0%" style="stop-color:#FFCDD2;stop-opacity:1" />
+      <stop offset="60%" style="stop-color:#EF5350;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C62828;stop-opacity:1" />
     </linearGradient>
-    <linearGradient id="oniHead" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" style="stop-color:#D32F2F;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#8B0000;stop-opacity:1" />
-    </linearGradient>
-    <filter id="glow">
-      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
-      <feMerge>
-        <feMergeNode in="coloredBlur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
+    <!-- Красное свечение -->
+    <radialGradient id="oniGlow">
+      <stop offset="0%" style="stop-color:#FF8A80;stop-opacity:0.7" />
+      <stop offset="100%" style="stop-color:#C62828;stop-opacity:0" />
+    </radialGradient>
   </defs>
-  
-  <!-- Тело Они -->
-  <ellipse cx="32" cy="32" rx="14" ry="18" fill="url(#oniBody)"/>
-  <ellipse cx="32" cy="30" rx="12" ry="16" fill="#FF4444" opacity="0.8"/>
-  
-  <!-- Голова -->
-  <circle cx="32" cy="18" r="12" fill="url(#oniHead)"/>
-  <circle cx="32" cy="18" r="10" fill="#DC143C" opacity="0.9"/>
-  
-  <!-- Большие изогнутые рога -->
-  <path d="M22 8 Q18 0 14 4 Q18 8 22 12 Q24 10 22 8" fill="#2B0000"/>
-  <path d="M24 10 Q20 2 16 6 Q20 10 24 14 Q26 12 24 10" fill="#4B0000"/>
-  <path d="M22 8 Q20 4 22 6" fill="#1a0000"/>
-  
-  <path d="M42 8 Q46 0 50 4 Q46 8 42 12 Q40 10 42 8" fill="#2B0000"/>
-  <path d="M40 10 Q44 2 48 6 Q44 10 40 14 Q38 12 40 10" fill="#4B0000"/>
-  <path d="M42 8 Q44 4 42 6" fill="#1a0000"/>
-  
-  <!-- Глаза - злые и светящиеся -->
-  <circle cx="28" cy="16" r="4" fill="#FFD700" filter="url(#glow)"/>
-  <circle cx="36" cy="16" r="4" fill="#FFD700" filter="url(#glow)"/>
-  <circle cx="28" cy="16" r="2.5" fill="#FFA500"/>
-  <circle cx="36" cy="16" r="2.5" fill="#FFA500"/>
-  <circle cx="28" cy="16" r="1" fill="#000"/>
-  <circle cx="36" cy="16" r="1" fill="#000"/>
-  
-  <!-- Брови - злые -->
-  <path d="M24 12 Q26 10 28 12" stroke="#000" stroke-width="2" fill="none"/>
-  <path d="M36 12 Q38 10 40 12" stroke="#000" stroke-width="2" fill="none"/>
-  
-  <!-- Рот - злой с клыками -->
-  <path d="M28 22 Q32 26 36 22" stroke="#000" stroke-width="2.5" fill="none"/>
-  <path d="M30 22 L32 24 L34 22" fill="#000"/>
-  <path d="M26 24 L28 22 L26 20" fill="#FFF"/>
-  <path d="M38 24 L36 22 L38 20" fill="#FFF"/>
-  
-  <!-- Мощные руки -->
-  <ellipse cx="20" cy="30" rx="7" ry="11" fill="url(#oniHead)"/>
-  <ellipse cx="20" cy="30" rx="5" ry="9" fill="#B71C1C"/>
-  <ellipse cx="44" cy="30" rx="7" ry="11" fill="url(#oniHead)"/>
-  <ellipse cx="44" cy="30" rx="5" ry="9" fill="#B71C1C"/>
-  
-  <!-- Мускулы -->
-  <ellipse cx="20" cy="28" rx="3" ry="2" fill="#8B0000" opacity="0.5"/>
-  <ellipse cx="44" cy="28" rx="3" ry="2" fill="#8B0000" opacity="0.5"/>
-  
+
+  <!-- Свечение -->
+  <circle cx="32" cy="30" r="22" fill="url(#oniGlow)"/>
+
+  <!-- Небольшой хвост-стрелка -->
+  <path d="M40 40 Q46 42 46 48 Q42 46 40 44Z" fill="#C62828"/>
+
+  <!-- Тело чиби-демона -->
+  <path
+    d="M22 26
+       Q22 20 26 18
+       Q32 16 38 18
+       Q42 20 42 26
+       Q42 32 39 36
+       Q36 40 32 40
+       Q28 40 25 36
+       Q22 32 22 26Z"
+    fill="url(#oniBody)"/>
+
   <!-- Ноги -->
-  <ellipse cx="26" cy="50" rx="6" ry="9" fill="url(#oniHead)"/>
-  <ellipse cx="38" cy="50" rx="6" ry="9" fill="url(#oniHead)"/>
-  
-  <!-- Тень -->
-  <ellipse cx="32" cy="58" rx="12" ry="3" fill="#000" opacity="0.3"/>
+  <path d="M26 40 Q25 46 26 50 Q28 50 30 48 Q30 44 30 40Z" fill="#C62828"/>
+  <path d="M38 40 Q39 46 38 50 Q36 50 34 48 Q34 44 34 40Z" fill="#C62828"/>
+
+  <!-- Рога -->
+  <path d="M26 19 L24 14 Q25 12 27 13 L28 18Z" fill="#FFEB3B"/>
+  <path d="M38 19 L40 14 Q39 12 37 13 L36 18Z" fill="#FFEB3B"/>
+
+  <!-- Глаза -->
+  <circle cx="28" cy="26" r="3.4" fill="#3E2723"/>
+  <circle cx="36" cy="26" r="3.4" fill="#3E2723"/>
+  <circle cx="27.3" cy="25.6" r="1.1" fill="#FFFFFF"/>
+  <circle cx="35.3" cy="25.6" r="1.1" fill="#FFFFFF"/>
+
+  <!-- Брови -->
+  <path d="M25 24 Q28 22 31 24" stroke="#4A148C" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+  <path d="M33 24 Q36 22 39 24" stroke="#4A148C" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Рот с клыками -->
+  <path d="M28 32 Q32 34 36 32" stroke="#3E2723" stroke-width="1.7" stroke-linecap="round" fill="none"/>
+  <path d="M30 32 L31 34 L32 32Z" fill="#FFFFFF"/>
+  <path d="M34 32 L33 34 L32 32Z" fill="#FFFFFF"/>
+
+  <!-- Маленькие ручки -->
+  <path d="M23 30 Q20 32 20 36 Q22 34 24 33" fill="#EF5350"/>
+  <path d="M41 30 Q44 32 44 36 Q42 34 40 33" fill="#EF5350"/>
 </svg>

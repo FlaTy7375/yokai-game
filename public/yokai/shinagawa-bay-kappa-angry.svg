@@ -1,0 +1,64 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bayKappaBodyAngry" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4DD0E1;stop-opacity:1" />
+      <stop offset="55%" style="stop-color:#00838F;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#006064;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="bayKappaGlowAngry">
+      <stop offset="0%" style="stop-color:#26C6DA;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#0097A7;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#004D40;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Свечение -->
+  <circle cx="32" cy="30" r="25" fill="url(#bayKappaGlowAngry)"/>
+
+  <!-- Тело -->
+  <path
+    d="M24 26
+       Q24 21 28 19.5
+       Q32 18.5 36 19.5
+       Q40 21 40 26
+       Q40 32 37.5 36
+       Q35 40 32 40
+       Q29 40 26.5 36
+       Q24 32 24 26Z"
+    fill="url(#bayKappaBodyAngry)"/>
+
+  <!-- Голова-чаша (треснувшая) -->
+  <circle cx="32" cy="22" r="7" fill="#0097A7"/>
+  <ellipse cx="32" cy="20.5" rx="5.3" ry="2.3" fill="#E0F7FA"/>
+  <path d="M30 20 L34 20" stroke="#212121" stroke-width="0.8" stroke-linecap="round"/>
+
+  <!-- Якорь (сломанный) -->
+  <path d="M32 19 L32 21 M30 20 L34 20 M32 21 L30 22.5 M32 21 L34 22.5" stroke="#212121" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M31 20 L33 22" stroke="#FF1744" stroke-width="1" stroke-linecap="round"/>
+
+  <!-- Лапы -->
+  <path d="M26 40 Q25 44 26 48 Q28 48 29 46 Q28.5 44 28.5 40Z" fill="#006064"/>
+  <path d="M38 40 Q39 44 38 48 Q36 48 35 46 Q35.5 44 35.5 40Z" fill="#006064"/>
+
+  <!-- Перепончатые руки (вытянутые) -->
+  <path d="M23 30 Q18 30 16 34 Q19 35 22 34Z" fill="#00838F"/>
+  <path d="M41 30 Q46 30 48 34 Q45 35 42 34Z" fill="#00838F"/>
+  <path d="M16 32 L14 30" stroke="#FF1744" stroke-width="2" stroke-linecap="round"/>
+  <path d="M48 32 L50 30" stroke="#FF1744" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Лицо (злое) -->
+  <circle cx="29" cy="24" r="2.7" fill="#004D40"/>
+  <circle cx="35" cy="24" r="2.7" fill="#004D40"/>
+  <ellipse cx="28.5" cy="23.6" rx="1.2" ry="0.9" fill="#FF1744"/>
+  <ellipse cx="34.5" cy="23.6" rx="1.2" ry="0.9" fill="#FF1744"/>
+
+  <!-- Злой рот -->
+  <ellipse cx="32" cy="28" rx="3" ry="2.2" fill="#212121"/>
+  <path d="M30 28 L34 28" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
+
+
+
+
+
+
